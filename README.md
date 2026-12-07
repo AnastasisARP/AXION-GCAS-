@@ -37,3 +37,19 @@ Bare-Metal Cortex-M4 Binary (.elf / .bin)
         │
         ▼
 Closed-Loop Emulation (Unicorn + AeroBench F-16)
+
+---
+
+## Key Engineering Properties
+
+* **Target:** Bare-metal ARM Cortex-M4 (`thumbv7em-none-eabi`) with custom vector table, Reset handler, and SysTick-driven periodic task scheduling.
+* **Determinism:** No dynamic memory allocation, bounded execution, and deterministic active flight-state dispatch.
+* **Safety Architecture:** Built-in support for Control Flow Integrity (CFI), Triple Modular Redundancy (TMR) plumbing, and EKF/HAL integration.
+
+---
+
+## Source Code & Inquiries
+
+The compiler source code, runtime implementation, and full Language Specification are **proprietary**. Technical walkthroughs, architecture reviews, and live demonstrations are available upon request for engineering interviews or collaboration.
+
+* **Contact:** anastasisarap@gmail.com | [LinkedIn](https://www.linkedin.com/in/anastasios-arapisonoglou-a50aa3290/)
