@@ -10,7 +10,7 @@
 
 ## Closed-Loop Flight Demo (DARPA AeroBench F-16)
 
-![AXION F-16 GCAS Dive Recovery](f16_recovery.gif)
+![AXION F-16 GCAS Dive Recovery](axion_flight.gif)
 
 * **Scenario:** Ground Collision Avoidance System (GCAS) recovery from a $-63^\circ$ nose-down dive at $6,200\text{ ft}$ and $540\text{ ft/sec}$.
 * **Execution:** Flight control laws written in AXION, compiled to bare-metal ARM Cortex-M4 machine code (`.elf`/`.bin`), and executed in closed loop via Unicorn CPU emulation against the nonlinear 6-DOF DARPA AeroBench F-16 model.
